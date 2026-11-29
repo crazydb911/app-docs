@@ -1,34 +1,86 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Support — RestTimer (組間計時)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1d1d1f; }
-    h1, h2 { color: #0a0a0a; }
-    .card { background: #f5f5f7; padding: 16px 20px; border-radius: 12px; margin: 16px 0; }
+    body {
+      background-color: #050508;
+      color: #f4f4f6;
+      font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+    .glass-card {
+      background: rgba(18, 19, 26, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+    }
   </style>
 </head>
-<body>
-  <h1>RestTimer (組間計時) Support / 技術支援</h1>
-  <div class="card">
-    <p><strong>Hands-free gym rest timer for Apple Watch.</strong><br>
-    Turn the Digital Crown (±5s), pick evidence-based rest presets (1m / 1:30 / 2m / 3m), monitor live heart rate, and start with Wrist Flick, Wrist Shake, or Double Tap.</p>
+<body class="min-h-screen flex flex-col antialiased selection:bg-white/20">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#050508]/80 backdrop-blur-xl">
+    <div class="max-w-4xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 text-white hover:opacity-90 transition">
+        <span class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center bg-white/5">
+          <span class="w-2.5 h-2.5 rounded-full" style="background:#FF5E3A; box-shadow: 0 0 12px #FF5E3A;"></span>
+        </span>
+        <span class="font-display font-bold tracking-tight text-sm sm:text-base">WatchApps <span class="text-white/45 font-normal">by crazydb911</span></span>
+      </a>
+      <nav class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm text-white/70">
+        <a href="./index.html" class="hover:text-white transition">RestTimer</a>
+        <a href="./support.html" class="hover:text-white transition text-white font-semibold">Support</a>
+        <a href="./privacy.html" class="hover:text-white transition ">Privacy</a>
+        <a href="../slowjog/index.html" class="hidden sm:inline hover:text-white transition">SlowJog (超慢跑節拍)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-5 py-10 sm:py-14">
+    <div class="mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono-tech border border-white/10 bg-white/5 mb-4">
+        <span class="w-2 h-2 rounded-full" style="background:#FF5E3A;"></span>
+        <span>watchOS 11+ Standalone · RestTimer (組間計時)</span>
+      </div>
+      
+<h1 class="font-display text-3xl font-bold tracking-tight text-white mb-3">Support &amp; FAQ / 技術支援</h1>
+<p class="text-white/65 mb-8">Quick troubleshooting &amp; tips for RestTimer (組間計時) on Apple Watch.</p>
+<div class="space-y-4">
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Heart rate shows "--"? / 心率顯示「--」？</h2>
+    <p class="text-sm text-white/70">Open Apple Watch <strong>Settings › Health › Apps › RestTimer</strong> and enable Heart Rate &amp; Workouts permissions.<br>請至手錶「設定」›「健康」›「App」›「組間計時」，開啟「心率」與「體能訓練」授權。</p>
   </div>
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Why do animations pause after 15 seconds? / 為什麼動畫幾秒後會暫停？</h2>
+    <p class="text-sm text-white/70">watchOS dims the screen after 15s by default to save battery (timers, HR &amp; haptics continue in the background). To extend to 70s, open Watch <strong>Settings › Display &amp; Brightness › Wake Duration › Wake for 70 Seconds</strong>.<br>這是 watchOS 省電機制（倒數與心率仍會在背景運行）。可至手錶「設定」›「螢幕顯示與亮度」›「喚醒持續時間」改選「喚醒 70 秒」。</p>
+  </div>
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Why doesn't Wrist Flick / Shake stop an active countdown?</h2>
+    <p class="text-sm text-white/70">To prevent accidental stops between sets, gestures start rest timers by default. You can toggle <em>Allow Gesture Stop</em> inside Settings (swipe left). If watchOS 26 system Wrist Flick dismisses the app, turn off Watch Settings › Gestures › Wrist Flick.</p>
+  </div>
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Watch Faces, Restore Purchases &amp; Promo Codes</h2>
+    <p class="text-sm text-white/70">Long-press the main timer screen to open the 11-face gallery editor. To restore Pro or redeem a Promo Code, swipe left › scroll to Pro Upgrade › tap <em>Restore Purchases</em> or <em>Redeem Code</em>.</p>
+  </div>
+</div>
 
-  <h2>FAQ / 常見問題</h2>
-  <ul>
-    <li><strong>Heart rate shows "--"?</strong><br>
-    Open Apple Watch Settings &rsaquo; Health &rsaquo; Apps &rsaquo; RestTimer and enable Heart Rate &amp; Workouts.</li>
-    <li><strong>Why doesn't Wrist Flick / Shake stop an active countdown?</strong><br>
-    To prevent accidental stops between sets, gestures start rest timers by default and stopping requires tapping the screen. You can enable "Allow Gesture Stop" in Settings (swipe left). If watchOS 26 system Wrist Flick dismisses the app, disable Watch Settings &rsaquo; Gestures &rsaquo; Wrist Flick.</li>
-    <li><strong>How do I switch watch faces?</strong><br>
-    Long-press the main timer screen to open the gallery editor (11 watch faces including 4 animated seasonal themes).</li>
-    <li><strong>Restore Pro purchase or redeem a Promo Code?</strong><br>
-    Swipe left &rsaquo; scroll to Pro Upgrade &rsaquo; tap <em>Restore Purchases</em> or <em>Redeem Code</em> (or redeem via App Store &rsaquo; Account &rsaquo; Redeem Gift Card or Code).</li>
-  </ul>
+    </div>
+  </main>
 
-  <p><a href="./privacy.html">Privacy Policy / 隱私權政策</a> · <a href="./index.html">Home / 首頁</a></p>
+  <footer class="border-t border-white/10 py-8 text-xs text-white/45">
+    <div class="max-w-4xl mx-auto px-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p>© 2026 crazydb911 · Standalone Apple Watch Apps</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="../index.html" class="hover:text-white transition">All Apps</a>
+        <a href="./support.html" class="hover:text-white transition">Support</a>
+        <a href="./privacy.html" class="hover:text-white transition">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

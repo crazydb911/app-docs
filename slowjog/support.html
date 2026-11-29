@@ -1,36 +1,86 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Support — SlowJog (超慢跑節拍)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1d1d1f; }
-    h1, h2 { color: #0a0a0a; }
-    .card { background: #f5f5f7; padding: 16px 20px; border-radius: 12px; margin: 16px 0; }
+    body {
+      background-color: #050508;
+      color: #f4f4f6;
+      font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+    .glass-card {
+      background: rgba(18, 19, 26, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+    }
   </style>
 </head>
-<body>
-  <h1>SlowJog (超慢跑節拍) Support / 技術支援</h1>
-  <div class="card">
-    <p><strong>Standalone Apple Watch 180 BPM Slow-Jogging Metronome &amp; Zone 2 Coach.</strong><br>
-    Adjust target minutes or cadence with the Digital Crown, stay in Zone 2 with real-time HRR alerts and Talk Test, and start hands-free with Wrist Flick, Shake, or Double Tap.</p>
+<body class="min-h-screen flex flex-col antialiased selection:bg-white/20">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#050508]/80 backdrop-blur-xl">
+    <div class="max-w-4xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 text-white hover:opacity-90 transition">
+        <span class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center bg-white/5">
+          <span class="w-2.5 h-2.5 rounded-full" style="background:#10F47A; box-shadow: 0 0 12px #10F47A;"></span>
+        </span>
+        <span class="font-display font-bold tracking-tight text-sm sm:text-base">WatchApps <span class="text-white/45 font-normal">by crazydb911</span></span>
+      </a>
+      <nav class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm text-white/70">
+        <a href="./index.html" class="hover:text-white transition">SlowJog</a>
+        <a href="./support.html" class="hover:text-white transition text-white font-semibold">Support</a>
+        <a href="./privacy.html" class="hover:text-white transition ">Privacy</a>
+        <a href="../resttimer/index.html" class="hidden sm:inline hover:text-white transition">RestTimer (組間計時)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-5 py-10 sm:py-14">
+    <div class="mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono-tech border border-white/10 bg-white/5 mb-4">
+        <span class="w-2 h-2 rounded-full" style="background:#10F47A;"></span>
+        <span>watchOS 11+ Standalone · SlowJog (超慢跑節拍)</span>
+      </div>
+      
+<h1 class="font-display text-3xl font-bold tracking-tight text-white mb-3">Support &amp; FAQ / 技術支援</h1>
+<p class="text-white/65 mb-8">Quick troubleshooting &amp; tips for SlowJog (超慢跑節拍) on Apple Watch.</p>
+<div class="space-y-4">
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Heart rate shows "--" or Zone 2 isn't personalized?</h2>
+    <p class="text-sm text-white/70">Open Apple Watch <strong>Settings › Health › Apps › SlowJog</strong> and enable Heart Rate, Resting Heart Rate, VO2Max, Date of Birth, and Workouts.<br>請至手錶「設定」›「健康」›「App」›「超慢跑節拍」開啟心率、安靜心率、最大攝氧量、出生年份與體能訓練授權。</p>
   </div>
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Can I play music while using the metronome? / 可以邊聽音樂邊跑嗎？</h2>
+    <p class="text-sm text-white/70">Yes. SlowJog uses ambient audio mixing so Click/Woodblock beats blend smoothly with Apple Music, Spotify, or Podcasts without pausing playback.</p>
+  </div>
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Why do animations pause after 15 seconds? / 為什麼動畫幾秒後會暫停？</h2>
+    <p class="text-sm text-white/70">watchOS dims the screen after 15s by default to save battery (cadence haptics, sound, HR &amp; workout logging keep running in the background). To extend to 70s, open Watch <strong>Settings › Display &amp; Brightness › Wake Duration › Wake for 70 Seconds</strong>.</p>
+  </div>
+  <div class="glass-card rounded-2xl p-5">
+    <h2 class="font-semibold text-white mb-1">Anti-Accidental-Pause Gestures, Watch Faces &amp; Restore</h2>
+    <p class="text-sm text-white/70">Gestures start your run by default to prevent accidental mid-run pauses (toggle <em>Allow Gesture Pause</em> in Settings). Long-press the main screen for the 11-face editor. Swipe left › Pro Upgrade to <em>Restore Purchases</em> or <em>Redeem Code</em>.</p>
+  </div>
+</div>
 
-  <h2>FAQ / 常見問題</h2>
-  <ul>
-    <li><strong>Heart rate shows "--" or Zone 2 is not personalized?</strong><br>
-    Open Apple Watch Settings &rsaquo; Health &rsaquo; Apps &rsaquo; SlowJog and enable Heart Rate, Resting Heart Rate, VO2Max, Date of Birth, and Workouts.</li>
-    <li><strong>Can I play music while using the metronome?</strong><br>
-    Yes. SlowJog uses ambient audio mixing so Click/Woodblock beats blend smoothly with Apple Music, Spotify, or Podcasts without pausing playback.</li>
-    <li><strong>Why doesn't Wrist Flick / Shake pause my run?</strong><br>
-    To prevent accidental pauses mid-run, gestures start your run by default and pausing requires tapping the screen. You can enable "Allow Gesture Pause" inside Settings (swipe left). If watchOS 26 system Wrist Flick dismisses the app, disable Watch Settings &rsaquo; Gestures &rsaquo; Wrist Flick.</li>
-    <li><strong>How do I customize watch faces?</strong><br>
-    Long-press the main watch face to enter the gallery editor (11 watch faces including 4 animated seasonal themes).</li>
-    <li><strong>Restore Pro purchase or redeem a Promo Code?</strong><br>
-    Swipe left &rsaquo; scroll to Pro Upgrade &rsaquo; tap <em>Restore Purchases</em> or <em>Redeem Code</em> (or redeem via App Store &rsaquo; Account &rsaquo; Redeem Gift Card or Code).</li>
-  </ul>
+    </div>
+  </main>
 
-  <p><a href="./privacy.html">Privacy Policy / 隱私權政策</a> · <a href="./index.html">Home / 首頁</a></p>
+  <footer class="border-t border-white/10 py-8 text-xs text-white/45">
+    <div class="max-w-4xl mx-auto px-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p>© 2026 crazydb911 · Standalone Apple Watch Apps</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="../index.html" class="hover:text-white transition">All Apps</a>
+        <a href="./support.html" class="hover:text-white transition">Support</a>
+        <a href="./privacy.html" class="hover:text-white transition">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

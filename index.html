@@ -1,31 +1,584 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>crazydb911 Apple Watch Apps — Support &amp; Privacy</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1d1d1f; }
-    h1 { color: #0a0a0a; }
-    .card { background: #f5f5f7; padding: 18px 20px; border-radius: 14px; margin: 16px 0; }
-    a { color: #0a84ff; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-  </style>
-</head>
-<body>
-  <h1>Apple Watch Apps — Support &amp; Privacy</h1>
-  <p>Official Support and Privacy Policy pages for standalone watchOS apps by crazydb911.</p>
 
-  <div class="card">
-    <h2>RestTimer（組間計時）</h2>
-    <p>Standalone Apple Watch gym rest timer with live heart rate, gestures, and 11 watch faces.</p>
-    <p><a href="./resttimer/support.html">Support / 技術支援</a> · <a href="./resttimer/privacy.html">Privacy Policy / 隱私權政策</a></p>
-  </div>
-
-  <div class="card">
-    <h2>SlowJog（超慢跑節拍）</h2>
-    <p>Standalone Apple Watch 180 BPM cadence metronome &amp; Zone 2 HRR trainer.</p>
-    <p><a href="./slowjog/support.html">Support / 技術支援</a> · <a href="./slowjog/privacy.html">Privacy Policy / 隱私權政策</a></p>
-  </div>
-</body>
-</html>
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>WatchApps by crazydb911</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-bright":"#39393c","background":"#131316","on-primary-container":"#006a31","on-error-container":"#ffdad6","on-error":"#690005","primary-fixed":"#64ff93","surface-variant":"#353438","outline-variant":"#3b4b3c","inverse-primary":"#006d32","error-container":"#93000a","inverse-surface":"#e5e1e5","outline":"#849584","surface":"#131316","on-tertiary":"#2f3038","on-primary":"#003917","surface-container-high":"#2a2a2d","surface-tint":"#00e471","tertiary-fixed-dim":"#c6c5d0","on-tertiary-fixed":"#1a1b23","surface-container-lowest":"#0e0e11","on-surface-variant":"#bacbb8","on-secondary":"#630f00","primary-container":"#10f47a","primary":"#c6ffcc","secondary-container":"#a92100","on-surface":"#e5e1e5","primary-fixed-dim":"#00e471","on-tertiary-fixed-variant":"#45464f","on-secondary-fixed":"#3d0600","on-secondary-container":"#ffbeaf","surface-dim":"#131316","on-background":"#e5e1e5","on-secondary-fixed-variant":"#8b1a00","error":"#ffb4ab","secondary":"#ffb4a3","surface-container-highest":"#353438","on-tertiary-container":"#5b5b64","inverse-on-surface":"#313033","on-primary-fixed":"#00210b","secondary-fixed-dim":"#ffb4a3","surface-container-low":"#1c1b1e","secondary-fixed":"#ffdad2","tertiary-fixed":"#e2e1ec","tertiary":"#f2f0fb","on-primary-fixed-variant":"#005224","surface-container":"#201f22","tertiary-container":"#d5d4df"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.25rem","margin-md":"1.5rem","margin-lg":"2.5rem","space-xl":"2rem","gutter":"1rem","gutter-lg":"1.5rem","space-md":"0.75rem","margin":"1rem"},fontFamily:{"headline-lg-mobile":["Space Grotesk"],"body-lg":["Geist"],"display-hero":["Space Grotesk"],"headline-lg":["Space Grotesk"],"headline-md":["Space Grotesk"],"body-sm":["Geist"],"display-hero-mobile":["Space Grotesk"],"headline-sm":["Geist"],"label-badge":["JetBrains Mono"],"label-micro":["JetBrains Mono"],"body-md":["Geist"],"label-telemetry":["JetBrains Mono"]},fontSize:{"headline-lg-mobile":["26px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"display-hero":["56px",{lineHeight:"60px",letterSpacing:"-0.04em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"38px",letterSpacing:"-0.02em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"display-hero-mobile":["40px",{lineHeight:"44px",letterSpacing:"-0.03em",fontWeight:"700"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"label-badge":["11px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"600"}],"label-micro":["9px",{lineHeight:"12px",letterSpacing:"0.1em",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"label-telemetry":["13px",{lineHeight:"16px",letterSpacing:"0.04em",fontWeight:"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-16 max-w-7xl mx-auto px-gutter lg:px-gutter-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="overview" href="./index.html"><img alt="WatchApps Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDf173U-y8oYM31vGiqJCzmcOZ_2lm7wWNTczBZsSSwJAPYdqTT4YArihrMToR3l_AfDXPkh5wchlC0pAeNnRsoqT2655E-H1HGvMIKlmSmhQdqx8gdHuqO0Oq_fofwLsTBfpB-B3wC78NtOSsD6Av8L4FQkcgN0VUPtgCzVJV5zUejIbc8ksepRNgwiCXcN1lS-xmBP2i7q-400GuXs25NjjRMLH_LFP57AqicmqDn"/><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">WatchApps</span><span class="font-label-micro text-label-micro uppercase bg-surface-container-high text-on-surface-variant px-space-xs py-0.5 rounded-DEFAULT tracking-wider">by crazydb911</span></div></a></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-on-surface font-semibold"><a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" data-path="resttimer-interval-timer" href="#resttimer">RestTimer 組間計時</a><a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" data-path="slowjog-cadence-metronome" href="#slowjog">SlowJog 超慢跑節拍</a><a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" data-path="core-architecture" href="#features">Core Features 核心技術</a><a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" data-path="support-knowledgebase" href="#support">Support &amp; FAQ 支援</a><a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" data-path="privacy-hub" href="#privacy">Privacy Hub 隱私權</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-badge text-label-badge uppercase tracking-wider text-on-surface">watchOS 11+ Standalone</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-16rem)]"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow Orbs behind hero canvas -->
+<div class="relative w-full overflow-hidden bg-surface">
+<div class="absolute -top-40 left-1/4 w-[500px] h-[500px] bg-secondary-container/10 blur-[130px] pointer-events-none rounded-full"></div>
+<div class="absolute -top-32 right-1/4 w-[550px] h-[550px] bg-primary-container/10 blur-[140px] pointer-events-none rounded-full"></div>
+<!-- 1. HERO SECTION -->
+<section class="relative max-w-7xl mx-auto px-gutter lg:px-gutter-lg pt-space-xl pb-margin-lg lg:pb-margin-lg">
+<div class="flex flex-col items-center text-center max-w-4xl mx-auto space-y-space-md">
+<!-- Standalone Live Status Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high/90 shadow-md">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<span class="font-label-badge text-label-badge text-on-surface uppercase tracking-wider">
+            100% Standalone watchOS • Zero iPhone Tethering 零手機依賴 • Offline-First
+          </span>
+</div>
+<!-- Hero Headline (Strict Base Token) -->
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-[1.08] max-w-3xl">
+          Standalone watchOS Apps <br class="hidden sm:inline"/>
+<span class="bg-gradient-to-r from-primary via-on-surface to-secondary bg-clip-text text-transparent">
+            Built for Real Training
+          </span>
+</h1>
+<!-- Bilingual Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          專為實戰訓練打造的獨立 Apple Watch 專業應用 — 100% 腕上原生離線運算，極致零追蹤隱私。甩開手機束縛，回歸極簡純粹的運動專注力。
+        </p>
+<!-- CTA Cluster -->
+<div class="flex flex-wrap items-center justify-center gap-space-md pt-space-xs">
+<!-- Primary CTA RestTimer -->
+<a class="group relative inline-flex items-center gap-space-xs px-space-lg py-space-md rounded-xl bg-surface-container-highest hover:bg-surface-bright text-secondary font-headline-sm text-headline-sm transition-all shadow-[0_0_24px_-4px_rgba(255,94,58,0.35)]" href="#resttimer">
+<span class="material-symbols-outlined text-[20px] text-secondary">timer</span>
+<span>Explore RestTimer 組間計時</span>
+<span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-0.5">arrow_forward</span>
+</a>
+<!-- Primary CTA SlowJog -->
+<a class="group relative inline-flex items-center gap-space-xs px-space-lg py-space-md rounded-xl bg-surface-container-highest hover:bg-surface-bright text-primary-container font-headline-sm text-headline-sm transition-all shadow-[0_0_24px_-4px_rgba(16,244,122,0.35)]" href="#slowjog">
+<span class="material-symbols-outlined text-[20px] text-primary-container">directions_run</span>
+<span>Explore SlowJog 超慢跑節拍</span>
+<span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-0.5">arrow_forward</span>
+</a>
+<!-- Quick Navigation Hub Jump -->
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-body-md text-body-md transition-colors" href="#matrix-hub">
+<span class="material-symbols-outlined text-[18px]">contact_support</span>
+<span>Support &amp; Privacy Hub</span>
+</a>
+</div>
+<!-- 3 Micro Value Metrics -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm w-full max-w-3xl pt-space-lg">
+<div class="flex flex-col items-center justify-center p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">phone_disabled</span>
+<span class="font-label-telemetry text-label-telemetry text-on-surface font-bold">0% Dependency</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">100% 腕上獨立離線運作</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">format_image_left</span>
+<span class="font-label-telemetry text-label-telemetry text-on-surface font-bold">0 Trackers &amp; Ads</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">無任何追蹤碼 • 零資料上傳</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">motion_blur</span>
+<span class="font-label-telemetry text-label-telemetry text-on-surface font-bold">30fps Dynamic Faces</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">GPU 加速流暢動態錶面</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. DUAL APP SHOWCASE CARDS (Asymmetric 2-Column Bento Grid) -->
+<section class="max-w-7xl mx-auto px-gutter lg:px-gutter-lg pb-margin-lg space-y-space-xl">
+<!-- APP 1: RESTTIMER -->
+<div class="relative rounded-xl bg-surface-container-low p-space-lg lg:p-margin-md shadow-xl overflow-hidden transition-all" id="resttimer">
+<!-- Titanium Ambient Accent Flare -->
+<div class="absolute -right-24 -top-24 w-96 h-96 bg-secondary-container/15 blur-3xl pointer-events-none rounded-full"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Text & Specs Column -->
+<div class="lg:col-span-7 flex flex-col space-y-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-micro text-label-micro uppercase tracking-wider font-semibold">
+                Strength &amp; Hypertrophy 重訓專用
+              </span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-micro text-label-micro uppercase">
+                watchOS 10.0+ Native
+              </span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+                RestTimer: Precision Interval &amp; Recovery
+              </h2>
+<p class="font-headline-sm text-headline-sm text-secondary font-medium mt-1">
+                組間休息計時器 • 力量舉與肌肥大專屬心率監測
+              </p>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              專為大重量深蹲、臥推、硬舉與各類肌力訓練打造。告別頻繁點按手機螢幕的窘態，透過加速度感測器手勢免觸碰啟動，並即時整合 HealthKit 心率恢復通知，精確掌握每一組最佳起槓時機。
+            </p>
+<!-- Feature Pills Group -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
+<!-- Pill 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">gesture</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">Hands-Free Gestures</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Wrist Flick 甩手 / 搖晃即刻啟動計時，內建高靈敏防誤觸機制。
+                </p>
+</div>
+<!-- Pill 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">Science-Based Presets</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  1m / 1:30 / 2m / 3m 經典肌肥大預設，旋轉 Digital Crown 微調 ±5 秒。
+                </p>
+</div>
+<!-- Pill 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">ecg_heart</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">Live HR Recovery Alert</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  即時心率恢復警示，心率下降至設定閾值（如 118 BPM）自動震動提醒。
+                </p>
+</div>
+<!-- Pill 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">11 Bespoke Watch Faces</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  獨創 4 款季節節慶動態錶面（雪景、跨年煙火、天燈祈福、粉櫻飛舞）。
+                </p>
+</div>
+</div>
+<!-- Action Buttons Hub -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-highest hover:bg-surface-bright text-on-surface font-body-md text-body-md transition-colors" href="./resttimer/support.html">
+<span class="material-symbols-outlined text-[18px] text-secondary">help</span>
+<span>RestTimer 支援常見問題</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-body-md text-body-md transition-colors" href="./resttimer/privacy.html">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>隱私權政策</span>
+</a>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface-variant font-label-micro text-label-micro">
+<span class="material-symbols-outlined text-[14px] text-secondary">watch</span>
+<span>watchOS Standalone App</span>
+</div>
+</div>
+</div>
+<!-- Watch Hardware Display Mockup (RestTimer) -->
+<div class="lg:col-span-5 flex justify-center py-space-sm">
+<!-- Apple Watch Ultra Titanium Case Replica -->
+<div class="relative w-[280px] h-[340px] rounded-[52px] bg-gradient-to-br from-surface-bright via-surface-container-high to-surface-container-lowest p-3 shadow-2xl">
+<!-- Digital Crown Pusher Accent -->
+<div class="absolute -right-2 top-20 w-3 h-14 rounded-r-md bg-surface-bright shadow-md flex items-center justify-center">
+<div class="w-1 h-10 rounded-full bg-secondary"></div>
+</div>
+<div class="absolute -right-1.5 top-40 w-2 h-8 rounded-r-sm bg-surface-container-high"></div>
+<!-- Left Action Button -->
+<div class="absolute -left-1.5 top-28 w-2 h-12 rounded-l-sm bg-secondary-container"></div>
+<!-- OLED Black Screen -->
+<div class="relative w-full h-full rounded-[42px] bg-surface-container-lowest p-space-md flex flex-col justify-between overflow-hidden shadow-inner">
+<!-- Status Top Bar -->
+<div class="flex items-center justify-between font-label-micro text-label-micro text-on-surface-variant">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[12px]">fitness_center</span>
+<span>SET 4 / 5</span>
+</div>
+<span class="font-label-telemetry text-label-telemetry font-bold text-on-surface">09:41</span>
+<div class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-on-surface-variant">REC</span>
+</div>
+</div>
+<!-- Timer Circular Display in Laser Coral -->
+<div class="relative my-auto flex flex-col items-center justify-center">
+<svg class="w-40 h-40 transform -rotate-90" viewbox="0 0 160 160">
+<circle class="text-surface-container-high" cx="80" cy="80" fill="transparent" r="68" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-secondary" cx="80" cy="80" fill="transparent" r="68" stroke="currentColor" stroke-dasharray="427" stroke-dashoffset="130" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center text-center">
+<span class="font-label-micro text-label-micro text-on-surface-variant uppercase tracking-widest">Rest Interval</span>
+<span class="font-display-hero text-[38px] leading-tight text-on-surface font-bold tracking-tight">01:30</span>
+<span class="font-label-telemetry text-label-telemetry text-secondary font-semibold">BARBELL SQUAT</span>
+</div>
+</div>
+<!-- Biometric Telemetry Bar -->
+<div class="pt-1 bg-surface-container-low/80 rounded-xl p-2 flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary animate-pulse">favorite</span>
+<div>
+<div class="font-label-telemetry text-label-telemetry text-on-surface font-bold">142 <span class="text-[9px] font-normal text-on-surface-variant">BPM</span></div>
+<div class="font-label-micro text-[8px] text-secondary">Target: 118 BPM</div>
+</div>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-micro text-label-micro">
+<span class="material-symbols-outlined text-[11px]">pan_tool</span>
+<span>甩手再開</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- APP 2: SLOWJOG -->
+<div class="relative rounded-xl bg-surface-container-low p-space-lg lg:p-margin-md shadow-xl overflow-hidden transition-all" id="slowjog">
+<!-- Titanium Ambient Accent Flare (Volt Green) -->
+<div class="absolute -left-24 -bottom-24 w-96 h-96 bg-primary-container/15 blur-3xl pointer-events-none rounded-full"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Watch Hardware Display Mockup (SlowJog) - Swapped order for asymmetric layout -->
+<div class="order-2 lg:order-1 lg:col-span-5 flex justify-center py-space-sm">
+<!-- Apple Watch Ultra Titanium Case Replica -->
+<div class="relative w-[280px] h-[340px] rounded-[52px] bg-gradient-to-br from-surface-bright via-surface-container-high to-surface-container-lowest p-3 shadow-2xl">
+<!-- Digital Crown Pusher Accent -->
+<div class="absolute -right-2 top-20 w-3 h-14 rounded-r-md bg-surface-bright shadow-md flex items-center justify-center">
+<div class="w-1 h-10 rounded-full bg-primary-container"></div>
+</div>
+<div class="absolute -right-1.5 top-40 w-2 h-8 rounded-r-sm bg-surface-container-high"></div>
+<!-- Left Action Button -->
+<div class="absolute -left-1.5 top-28 w-2 h-12 rounded-l-sm bg-on-primary-container"></div>
+<!-- OLED Black Screen -->
+<div class="relative w-full h-full rounded-[42px] bg-surface-container-lowest p-space-md flex flex-col justify-between overflow-hidden shadow-inner">
+<!-- Status Top Bar -->
+<div class="flex items-center justify-between font-label-micro text-label-micro text-on-surface-variant">
+<div class="flex items-center gap-1 text-primary-container">
+<span class="material-symbols-outlined text-[12px]">directions_run</span>
+<span>ZONE 2 COACH</span>
+</div>
+<span class="font-label-telemetry text-label-telemetry font-bold text-on-surface">17:45</span>
+<div class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="text-primary-container">SYNC</span>
+</div>
+</div>
+<!-- Metronome Cadence Visualizer Center -->
+<div class="relative my-auto flex flex-col items-center justify-center">
+<!-- Concentric Cadence Rings -->
+<div class="relative flex items-center justify-center w-36 h-36">
+<div class="absolute inset-0 rounded-full bg-primary-container/10 animate-ping"></div>
+<div class="absolute w-28 h-28 rounded-full bg-surface-container-high/50 flex items-center justify-center"></div>
+<div class="relative z-10 flex flex-col items-center justify-center">
+<span class="font-label-micro text-label-micro text-primary uppercase tracking-wider">Cadence</span>
+<span class="font-display-hero text-[42px] leading-none text-on-surface font-bold tracking-tight">180</span>
+<span class="font-label-telemetry text-label-telemetry text-primary-container font-semibold mt-1">SPM METRONOME</span>
+</div>
+</div>
+</div>
+<!-- Biometric Telemetry Bar: HRR & Zone 2 Target -->
+<div class="bg-surface-container-low/80 rounded-xl p-2 flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary animate-pulse">monitor_heart</span>
+<div>
+<div class="font-label-telemetry text-label-telemetry text-on-surface font-bold">128 <span class="text-[9px] font-normal text-on-surface-variant">BPM</span></div>
+<div class="font-label-micro text-[8px] text-primary">HRR 62% • Zone 2 最佳燃脂</div>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-micro text-[9px] text-on-surface-variant">4,280 STEPS</span>
+<span class="font-label-badge text-[10px] text-primary-container font-bold">LOCK 鎖定中</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Text & Specs Column -->
+<div class="order-1 lg:order-2 lg:col-span-7 flex flex-col space-y-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-micro text-label-micro uppercase tracking-wider font-semibold">
+                Cardio &amp; Zone 2 超慢跑專用
+              </span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-micro text-label-micro uppercase">
+                watchOS 10.0+ Native
+              </span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+                SlowJog: 180 BPM Cadence &amp; Zone 2 Coach
+              </h2>
+<p class="font-headline-sm text-headline-sm text-primary font-medium mt-1">
+                超慢跑節拍器 • 儲備心率 (HRR) Zone 2 有氧科學燃脂
+              </p>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              風靡全球的不傷膝低強度慢跑訓練神器。精準鎖定每分鐘 180 步黃金步頻，搭載 Apple Watch Taptic Engine 節拍觸覺微震與雙重音效。即時演算法無縫監控有氧漂移與心率區間，確保您始終落在高效燃脂且不堆積乳酸的最佳舒適圈。
+            </p>
+<!-- Feature Pills Group -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
+<!-- Pill 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">180 BPM Pure Cadence</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  觸覺脈衝微震 + 清脆電子音 / 溫潤木魚聲，支援 Apple Music / Podcast 背景混合。
+                </p>
+</div>
+<!-- Pill 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">heart_check</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">HealthKit Zone 2 HRR</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  依靜息心率動態校準 Zone 2 範圍，整合三階段說話測試 (Talk Test) 與漂移警示。
+                </p>
+</div>
+<!-- Pill 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">Accidental-Pause Safety</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  跑動防誤觸安全鎖定，即便揮汗如雨或衣袖摩擦也絕不意外暫停紀錄。
+                </p>
+</div>
+<!-- Pill 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/70">
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span class="font-label-telemetry text-label-telemetry font-bold">11 Fluid Watch Faces</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  隨步頻脈動的呼吸動態刻度，卡路里、步數與即時心率一目了然。
+                </p>
+</div>
+</div>
+<!-- Action Buttons Hub -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-highest hover:bg-surface-bright text-on-surface font-body-md text-body-md transition-colors" href="./slowjog/support.html">
+<span class="material-symbols-outlined text-[18px] text-primary">help</span>
+<span>SlowJog 支援常見問題</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-body-md text-body-md transition-colors" href="./slowjog/privacy.html">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>隱私權政策</span>
+</a>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface-variant font-label-micro text-label-micro">
+<span class="material-symbols-outlined text-[14px] text-primary">watch</span>
+<span>watchOS Standalone App</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. CORE ARCHITECTURE FEATURES STRIP (4-Column Bento Modules) -->
+<section class="max-w-7xl mx-auto px-gutter lg:px-gutter-lg pb-margin-lg" id="features">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-sm">
+<div>
+<div class="font-label-badge text-label-badge uppercase tracking-wider text-primary mb-1">
+            Engineered Horology &amp; Biometrics
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+            Core Hardware &amp; Architecture 核心技術亮點
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          深度榨乾 Apple Watch 雙核心 S 系列晶片與神經網路引擎潛能，堅持本機即時演算，守護極致純粹的運動體驗。
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Feature Card 1 -->
+<div class="rounded-xl bg-surface-container-low p-space-md flex flex-col justify-between shadow-md hover:bg-surface-container transition-all group">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">animation</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              30fps Animated Watch Faces
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              極致流暢錶面美學：聖誕白雪、台北 101 煙火、平溪祈福天燈、春季落櫻。獨立 GPU 原生渲染，毫無掉幀與過度耗電。
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-micro text-label-micro text-on-surface-variant/80 uppercase">
+            Native Metal • 30 FPS Lock
+          </div>
+</div>
+<!-- Feature Card 2 -->
+<div class="rounded-xl bg-surface-container-low p-space-md flex flex-col justify-between shadow-md hover:bg-surface-container transition-all group">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">front_hand</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              Hands-Free Safety Gestures
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              甩手、搖手、雙指互點立即啟動；結合加速度感測器防誤觸演算法，即使手握 100KG 槓鈴或配戴厚重重訓手套也能精準操作。
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-micro text-label-micro text-on-surface-variant/80 uppercase">
+            CoreMotion • Zero Miss-Triggers
+          </div>
+</div>
+<!-- Feature Card 3 -->
+<div class="rounded-xl bg-surface-container-low p-space-md flex flex-col justify-between shadow-md hover:bg-surface-container transition-all group">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">vital_signs</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              HealthKit Edge Intelligence
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              健康數據邊緣運算：100% 於手錶晶片即時運算 Heart Rate Reserve (HRR)、心率恢復率 (HRV) 與燃脂心率區間，不依賴任何外部雲端。
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-micro text-label-micro text-on-surface-variant/80 uppercase">
+            HealthKit API • On-Device Neural
+          </div>
+</div>
+<!-- Feature Card 4 -->
+<div class="rounded-xl bg-surface-container-low p-space-md flex flex-col justify-between shadow-md hover:bg-surface-container transition-all group">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">lock</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              100% Offline Privacy Guarantee
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              極致零追蹤隱私：無帳號註冊系統、無任何第三方分析 SDK、無廣告識別碼。您的所有運動生理數據僅保存在您本機的 Apple HealthKit 中。
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-micro text-label-micro text-on-surface-variant/80 uppercase">
+            No Network Stack Required
+          </div>
+</div>
+</div>
+</section>
+<!-- 4. QUICK SUPPORT & PRIVACY MATRIX / DIRECTORY -->
+<section class="max-w-7xl mx-auto px-gutter lg:px-gutter-lg pb-margin-lg" id="matrix-hub">
+<div class="rounded-xl bg-surface-container-low p-space-lg lg:p-margin-md shadow-xl">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs text-primary font-label-badge text-label-badge uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-[16px]">hub</span>
+<span>Navigation Matrix &amp; Resource Directory</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+              Support &amp; Privacy Hub 快速導覽矩陣
+            </h2>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">
+            全系列 watchOS 獨立應用專屬技術支援、手勢校準指南、心率感測除錯與官方隱私權宣告。
+          </div>
+</div>
+<!-- Matrix Bento Grid (2 Columns) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- RestTimer Matrix Card -->
+<div class="p-space-md rounded-xl bg-surface-container-high/60 flex flex-col justify-between space-y-space-md shadow-sm">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">RestTimer 組間計時器</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-micro text-label-micro uppercase">
+                  Strength Edition
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                力量舉、健力三項與肌肥大專用組間計時與心率回降監測。
+              </p>
+</div>
+<div class="space-y-space-xs pt-space-xs">
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-bright transition-colors group" href="./resttimer/support.html">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">help</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">產品支援與使用教學 (Support &amp; FAQ)</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant">手勢設定、Digital Crown 靈敏度、HealthKit 授權排查</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-bright transition-colors group" href="./resttimer/privacy.html">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">policy</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">隱私權政策 (Privacy Policy)</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant">零追蹤、零伺服器存取、完全本地端存儲宣告</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- SlowJog Matrix Card -->
+<div class="p-space-md rounded-xl bg-surface-container-high/60 flex flex-col justify-between space-y-space-md shadow-sm">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">SlowJog 超慢跑節拍器</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-label-micro text-label-micro uppercase">
+                  Cardio Edition
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                180 BPM 節拍校正、Zone 2 儲備心率 (HRR) 與不傷膝有氧教練。
+              </p>
+</div>
+<div class="space-y-space-xs pt-space-xs">
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-bright transition-colors group" href="./slowjog/support.html">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">help</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">產品支援與使用教學 (Support &amp; FAQ)</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant">180 BPM 節拍微調、Taptic 觸覺反饋、防誤觸鎖定指南</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-bright transition-colors group" href="./slowjog/privacy.html">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">policy</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">隱私權政策 (Privacy Policy)</span>
+<span class="font-label-micro text-label-micro text-on-surface-variant">心率區間本地運算、無外部通訊請求承諾</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Contact & Developer Channel Sub-Banner -->
+<div class="mt-space-md p-space-sm rounded-lg bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">terminal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+              Developed by <strong class="text-on-surface">crazydb911</strong> • Independent watchOS Horology Lab Taiwan
+            </span>
+</div>
+<div class="flex items-center gap-space-md font-label-telemetry text-label-telemetry">
+<a class="text-primary hover:underline flex items-center gap-1" href="./resttimer/support.html">
+<span class="material-symbols-outlined text-[14px]">mail</span>
+<span>Developer Inquiry</span>
+</a>
+<span class="text-on-surface-variant/40">•</span>
+<span class="text-on-surface-variant">Release v2.4 Native</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script>
+  // Micro-interaction: Smooth anchor scrolling with header clearance offset
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (targetId && targetId !== '#') {
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          e.preventDefault();
+          const headerOffset = 76;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      }
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-margin-lg shadow-[0_-1px_12px_rgba(0,0,0,0.5)]"><div class="max-w-7xl mx-auto px-gutter lg:px-gutter-lg py-margin-lg"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-margin-md"><div class="space-y-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface">WatchApps</span><span class="font-label-micro text-label-micro uppercase bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT text-primary">Titanium Grade</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Engineered sports biomechanics telemetry and haptic pacing suites tailored exclusively for Apple Watch standalone performance.</p><div class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-micro text-label-micro"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed-dim"></span>Taiwan · Global Indie Development</div></div><div class="space-y-space-sm"><h4 class="font-label-telemetry text-label-telemetry uppercase text-on-surface tracking-wider">RestTimer Suite (組間計時)</h4><ul class="space-y-space-xs font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors block" data-path="resttimer-support" href="./resttimer/support.html">產品支援 · RestTimer Support</a></li><li><a class="hover:text-primary transition-colors block" data-path="resttimer-privacy-policy" href="./resttimer/privacy.html">隱私權政策 · Privacy Policy</a></li><li><a class="hover:text-primary transition-colors block" data-path="resttimer-interval-timer" href="#resttimer">Haptic Motor Calibration</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-telemetry text-label-telemetry uppercase text-on-surface tracking-wider">SlowJog Suite (超慢跑節拍)</h4><ul class="space-y-space-xs font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors block" data-path="slowjog-support" href="./slowjog/support.html">產品支援 · SlowJog Support</a></li><li><a class="hover:text-primary transition-colors block" data-path="slowjog-privacy-policy" href="./slowjog/privacy.html">隱私權政策 · Privacy Policy</a></li><li><a class="hover:text-primary transition-colors block" data-path="slowjog-cadence-metronome" href="#slowjog">180 SPM Metronomic Engine</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-telemetry text-label-telemetry uppercase text-on-surface tracking-wider">Architecture &amp; Trust</h4><ul class="space-y-space-xs font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors block" data-path="core-architecture" href="#features">Standalone Core Runtime</a></li><li><a class="hover:text-primary transition-colors block" data-path="privacy-hub" href="#privacy">Local-First Telemetry Guarantee</a></li><li><a class="hover:text-primary transition-colors block" data-path="support-knowledgebase" href="#support">Apple HealthKit &amp; Sensor FAQ</a></li></ul></div></div><div class="space-y-space-sm pt-space-lg bg-surface-container-low/40 p-space-md rounded-xl backdrop-blur-sm"><p class="font-label-micro text-label-micro uppercase text-on-surface-variant leading-normal tracking-wide">Legal &amp; Platform Compliance Disclaimer</p><p class="font-body-sm text-body-sm text-on-surface-variant/80 leading-relaxed">Apple, Apple Watch, watchOS, and HealthKit are registered trademarks of Apple Inc., registered in the U.S. and other countries. WatchApps and its individual suites (RestTimer, SlowJog) are independent software instrumentation developed by crazydb911, and are not sponsored, endorsed, or affiliated with Apple Inc. All biometric sensor analysis, heart rate zones, and active energy metrics are processed strictly on-device via local Apple HealthKit permissions.</p><div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm pt-space-xs"><span class="font-label-badge text-label-badge text-on-surface-variant">© 2026 crazydb911. All rights reserved.</span><span class="font-label-micro text-label-micro text-on-surface-variant/60">Engineered with Titanium Dark Minimalist Precision · High-Performance Horology UX</span></div></div></div></footer></body></html>
