@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — VortexLink by SunChiang Labs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #05070B;
+      color: #f4f4f6;
+      font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+    .glass-card {
+      background: rgba(14, 18, 28, 0.76);
+      border: 1px solid rgba(0, 229, 247, 0.14);
+      backdrop-filter: blur(18px);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-cyan-400/20">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#05070B]/85 backdrop-blur-xl">
+    <div class="max-w-4xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 text-white hover:opacity-90 transition">
+        <span class="w-8 h-8 rounded-full border border-cyan-400/30 flex items-center justify-center bg-cyan-400/10">
+          <span class="w-2.5 h-2.5 rounded-full" style="background:#00E5F7; box-shadow: 0 0 12px #00E5F7;"></span>
+        </span>
+        <span class="font-display font-bold tracking-tight text-sm sm:text-base">SunChiang Labs <span class="text-white/45 font-normal">· VortexLink</span></span>
+      </a>
+      <nav class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm text-white/70">
+        <a href="../index.html" class="hover:text-white transition">All Apps</a>
+        <a href="./support.html" class="hover:text-white transition text-cyan-300 font-semibold">Support</a>
+        <a href="./privacy.html" class="hover:text-white transition">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-5 py-10 sm:py-14">
+    <div class="mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono-tech border border-amber-400/25 bg-amber-400/10 text-amber-200 mb-4">
+        <span class="w-2 h-2 rounded-full" style="background:#FFB020;"></span>
+        <span>iOS 18+ · PC &amp; Console Game Streaming · VortexLink</span>
+      </div>
+
+      <h1 class="font-display text-3xl font-bold tracking-tight text-white mb-3">Support &amp; FAQ / 技術支援</h1>
+      <p class="text-white/65 mb-8">Setup guide and troubleshooting for VortexLink on iPhone and iPad.</p>
+
+      <div class="space-y-4">
+        <div id="pc-pairing" class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-2">PC Host Setup &amp; Pairing (No Extra Tool Needed) / 電腦主機免工具 3 步驟配對</h2>
+          <ol class="list-decimal list-inside space-y-1.5 text-sm text-white/75 mb-3">
+            <li>Install and run your preferred compatible PC streaming host on your own Windows PC (e.g., Sunshine or a compatible fork from its official release page).<br><span class="text-white/55">在您自己的電腦下載並啟動相容的串流主機程式。</span></li>
+            <li>In VortexLink on iPhone/iPad, tap <strong>Add Host</strong> (auto-discovered on LAN, or enter your PC's local IP) and open the 4-digit PIN pairing screen.<br><span class="text-white/55">在 VortexLink 點選「新增主機」並打開 4 位數 PIN 配對畫面。</span></li>
+            <li>On your PC browser, open <code class="font-mono-tech text-cyan-300">https://localhost:47990</code> → go to the <strong>PIN</strong> or <strong>Clients</strong> page → enter the 4-digit PIN and confirm.<br><span class="text-white/55">在電腦瀏覽器開啟 <code class="font-mono-tech text-cyan-300">https://localhost:47990</code> → 進入 PIN / Clients 頁輸入 4 碼確認即可完成。</span></li>
+          </ol>
+          <p class="text-xs text-white/60 border-t border-white/10 pt-3"><strong>Optional PC Diagnostics Utility / 選配 PC 檢查小精靈：</strong> Non-technical users can optionally run our read-only, non-resident Windows check script (<em>VortexLinkHostCheck</em>) to verify host status, open the local PIN page in one click, copy the LAN IP, access the host's native display/audio recovery page, or export an IP-redacted diagnostics report. It is completely optional and never required to use VortexLink.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-1">Local Network Permission &amp; Audio Recovery / 區域網路權限與退出還原音效</h2>
+          <p class="text-sm text-white/70">Ensure iOS <strong>Settings › Privacy &amp; Security › Local Network › VortexLink</strong> is enabled. VortexLink automatically ends host sessions on disconnect (and after background timeout) so your PC speakers and display restore cleanly.<br>請確認已在 iOS「設定 › 隱私權與安全性 › 區域網路」允許 VortexLink；正常退出或切背景超時後會自動還原電腦原本喇叭與螢幕。</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-1">How does Wi-Fi / Cellular Auto-Switch work? / Wi-Fi 與行動網路自動切換如何運作？</h2>
+          <p class="text-sm text-white/70">VortexLink monitors your active network path automatically. On Wi-Fi it selects your high-framerate profile (up to 120 FPS / 35 Mbps HEVC or AV1), and on 4G/5G cellular it switches to a bandwidth-optimized profile (e.g., 720p / 60 FPS / 8 Mbps AV1) to minimize stutter and latency spikes.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-1">Customizing ARPG Touch Studio &amp; JSON Sharing / 自訂觸控工作室與 JSON 分享</h2>
+          <p class="text-sm text-white/70">Open <strong>Touch Studio</strong> (or swipe from the screen edge during an active stream) to drag, resize, adjust opacity, remap inputs, or configure multi-step combo buttons. Use <strong>Export JSON</strong> and <strong>Import JSON</strong> to back up or share your custom virtual controller presets.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-1">Physical Controllers &amp; Auto-Hide / 實體遊戲控制器與自動隱藏</h2>
+          <p class="text-sm text-white/70">Connect any MFi or Bluetooth game controller to your iPhone or iPad. When <em>Auto-Hide with Physical Controller</em> is enabled in your layout profile, on-screen virtual controls hide automatically while you play.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-1">Restore Purchases &amp; Offer Codes / 回復購買與優惠代碼</h2>
+          <p class="text-sm text-white/70">Open <strong>Settings › VortexLink Pro</strong> and tap <em>Restore Purchases</em> to restore your lifetime Pro unlock across your iPhone and iPad, or tap <em>Redeem Offer Code</em> to apply a promotional code.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <h2 class="font-semibold text-white mb-1">Need direct help? / 聯絡技術支援</h2>
+          <p class="text-sm text-white/70">Email SunChiang Labs at <a href="mailto:hello@sunchiang.eu.cc" class="text-cyan-300 underline hover:text-cyan-200">hello@sunchiang.eu.cc</a> with your iOS version, device model, and network setup.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/10 py-8 text-xs text-white/45">
+    <div class="max-w-4xl mx-auto px-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p>© 2026 SunChiang Labs · hello@sunchiang.eu.cc</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="../index.html" class="hover:text-white transition">All Apps</a>
+        <a href="./support.html" class="hover:text-white transition">Support</a>
+        <a href="./privacy.html" class="hover:text-white transition">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
