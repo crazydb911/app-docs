@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — TapForge</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #0b0f17; color: #f1f5f9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .card { background: rgba(23, 28, 38, 0.85); border: 1px solid rgba(148, 163, 184, 0.16); }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <main class="max-w-3xl mx-auto px-5 py-12 space-y-6">
+    <div>
+      <p class="text-xs uppercase tracking-widest text-blue-400 font-semibold">SunChiang Labs · Android NFC Studio</p>
+      <h1 class="text-3xl font-bold mt-2">Privacy Policy / 隱私權政策 — TapForge</h1>
+      <p class="text-xs text-slate-400 mt-1">Effective Date: 2027-01-02</p>
+    </div>
+    <div class="card rounded-2xl p-5 border-l-4 border-l-blue-500">
+      <p class="text-sm leading-relaxed">
+        <strong>Summary / 重點摘要：</strong> TapForge processes all NFC reads, writes, MIFARE Classic sector inspections, ISO 7816-4 APDU commands, and HCE card emulations <strong>100% locally on your device</strong>. We do not collect, upload, track, or sell any tag UIDs, NDEF contents, keys, or personal information.
+      </p>
+    </div>
+    <div class="card rounded-2xl p-5 space-y-2 text-sm text-slate-300">
+      <h2 class="text-base font-semibold text-white">1. On-Device NFC Processing &amp; Optional Webhooks / 本機端 NFC 運算與選用 Webhook</h2>
+      <p>NFC permission is used exclusively to interact with physical NFC tags and Host Card Emulation (HCE) readers. EMV card numbers (Tag 5A / Track 2 Tag 57) are always masked on-device in both Smart Card inspection and APDU logs and are never stored in full. TapForge makes zero background network connections; Internet permission is used strictly when you explicitly configure and trigger a custom HTTP/HTTPS Webhook Tap Action to your own endpoint (e.g., Home Assistant or NAS).</p>
+    </div>
+    <div class="card rounded-2xl p-5 space-y-2 text-sm text-slate-300">
+      <h2 class="text-base font-semibold text-white">2. Data Retention &amp; Deletion / 資料保存與刪除政策</h2>
+      <p>Scanned tag history, favorites, custom write templates, Tap Action rules, and custom keys are stored solely inside the app's private on-device sandbox (<code>allowBackup="false"</code>) with zero cloud sync. You may delete individual items anytime inside the Vault, Tools, or Tap Actions screens, or erase all stored data completely by clearing app storage in Android Settings or uninstalling TapForge. Because no user data is collected on any server, no remote deletion request is required.</p>
+    </div>
+    <div class="card rounded-2xl p-5 space-y-2 text-sm text-slate-300">
+      <h2 class="text-base font-semibold text-white">3. In-App Purchases / 應用程式內購</h2>
+      <p>Optional one-time TapForge Pro upgrades are processed securely by Google Play Billing. SunChiang Labs never receives or stores your payment details.</p>
+    </div>
+    <div class="card rounded-2xl p-5 space-y-2 text-sm text-slate-300">
+      <h2 class="text-base font-semibold text-white">4. Trademarks &amp; Contact / 商標聲明與聯絡我們</h2>
+      <p>TapForge is an independent utility by SunChiang Labs and is not affiliated with or endorsed by any card issuer or transit operator. Questions or support requests: <a href="mailto:hello@sunchiang.eu.cc" class="text-blue-400 underline">hello@sunchiang.eu.cc</a></p>
+    </div>
+  </main>
+</body>
+</html>
